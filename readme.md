@@ -108,12 +108,11 @@ temp: temperature in celcius at time of recording
 `/audio/`: Contains 10-second audio clips from each microphone for each localized event, temporally centered on the 3-second window where the event occurred
 
 ### Scripts
-Two types of scripts are included in this repository:
-- scripts in 1_sync_audio and 2_bird_classification are provided for reference only: they require access to the large, unpublished passive acoustic monitoring dataset to run and are included to demonstrate the specific operations used for audio post processing and species classification.
-- scripts in 3_localization and 4_review_localizations can be run on the provided dataset to perform acoustic localization. 
+Scripts in this repository are included for reference, rather than to reproduce the exact localization parameters in the included tables. Running the scripts requires access to the large, unpublished passive acoustic monitoring dataset. 
 
 
 `/scripts/1_sync_audio/sync_utils.py`: python script with functions to synchronize audio files 
+
 `/scripts/1_sync_audio/sync_AudioMothGPS_dataset.py`: python script to accurately time-synchronize AudioMoth audio files by interpolating and resampling with GPS-recorded timestamps (runs on the raw, original PAM dataset, not included in this repository).
 
 `/scripts/2_bird_classification/detect.py`: apply HawkEars species classification CNN to audio files to detect songs of target species across the full, original PAM dataset (not included in this repository). 

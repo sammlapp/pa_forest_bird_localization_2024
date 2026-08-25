@@ -1,6 +1,10 @@
-# Run HawkEars classification model on day 1 of the 2024-05-16 deployment
-# uses opensoundscape version 0.10.2
-# see opso_tf_20240703.yml for full environment used
+"""Run HawkEars classification model on day 1 of the 2024-05-16 deployment
+uses opensoundscape version 0.10.2
+
+This script is provided for reference only, as the original dataset it was run
+on is not included in the public repository.
+"""
+
 from opensoundscape.ml.bioacoustics_model_zoo import load
 
 # note that in later opensoundscape versions, the bioacoustics_model_zoo was separated into its own package

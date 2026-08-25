@@ -1,6 +1,10 @@
-# sync all audio from an entire dataset
-# by using the PPS data to generate audio files starting at
-# a known time and having the exact desired sampling rate
+"""sync all audio from an entire dataset by using the PPS data to generate audio
+files starting at a known time and having the exact desired sampling rate
+
+This script is provided for reference only, as the original dataset it was run
+on is not included in the public repository.
+"""
+
 from sync_utils import correct_sample_rate, process_pps_file, trim_to_start_on_minute
 from pathlib import Path
 from tqdm import tqdm
