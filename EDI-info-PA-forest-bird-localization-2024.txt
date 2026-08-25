@@ -1,0 +1,63 @@
+Name: 
+    DataLoca: Pennsylvania forest bird song localization 2024
+
+Title:
+    DataLoca: Pennsylvania forest song bird localization 2024
+
+Creators:
+    Lapp, Sam (sam.lapp@colorado.edu). University of Pittsburgh. https://orcid.org/0000-0003-1637-6822
+    Rhinehart, Tessa. University of Pittsburgh. https://orcid.org/0000-0002-4352-3464
+    Knight, Elly. Boreal Avian Modelling Centre; Department of Biological Sciences at the University of Alberta. https://orcid.org/0000-0002-8578-892X
+    Edwards, Brandon. Institute for Wetland and Waterfowl Research. https://orcid.org/0000-0003-0865-3076
+    Yip, Dan. Environment and Climate Change Canada. https://orcid.org/0000-0002-7104-6482
+    Bayne, Erin. Boreal Avian Modelling Centre; Department of Biological Sciences at the University of Alberta. https://orcid.org/0000-0002-0679-4521
+    Kitzes, Justin. University of Pittsburgh. https://orcid.org/0000-0001-7839-3594
+
+Contacts:
+        Lapp, Sam (sam.lapp@colorado.edu). University of Pittsburgh. https://orcid.org/0000-0003-1637-6822
+
+Geographic Coverage (in degrees EPSG:4326 WGS84 or what you get if you click on google maps):
+    Geographic Description: 200x200m recorder array in State Game Lands 111, Pennsylvania, USA.
+    West Bounding Coordinate: 
+    East Bounding Coordinate: 
+    North Bounding Coordinate: 
+    South Bounding Coordinate: 
+
+Metadata Coordinate Reference System (CRS):
+    EPSG:32617
+    
+Temporal Coverage:
+    Begin Date: 16 May 2024 06:00:00
+    End Date: 16 May 2024 12:00:00
+
+Taxonomic Coverage:
+    Setophaga ruticilla
+    Setophaga citrina
+    Geothlypis trichas
+    Vireo olivaceus
+    Setophaga pensylvanica
+    Leiothlypis peregrina
+
+Abstract:
+    The Abstract will be used by full-text searches, and it should be rich with descriptive text. Multiple paragraphs may be included. It should contain enough information to allow potential data users to understand the data and decide on its fitness for use.
+
+    The abstract should be about the data, not the paper the data was used in.
+
+    In particular, descriptions should include information that does not fit into structured metadata, and focus on the “what”, “when”, and “where” information, general taxonomic information, as well as whether the data package is ongoing or completed.
+
+    Some general methods description is appropriate, and broad classes of measured parameters should also be included. For a large number of parameters, use categories instead of listing all parameters (e.g. use the term “nutrients” instead of nitrate, phosphate, calcium, etc.), in combination with the parameters that seem most relevant for search.
+
+Methods:
+    Method steps are descriptions of specific steps of the method employed when collecting data. They are intended to be descriptive, i.e., human-readable rather than machine-readable. Must contain two components
+
+    Collection:
+    Passive acoustic monitoring data was collected using AudioMoth v1.2.0 recorders with GPS receivers onboard for accurate temporal alignment in post-processing. 
+    
+    Validation: 
+    For each acoustic localization event, we performed manual review to confirm the event corresponds to the labeled species' song (no calls included), and that the cross correlation algorithm correctly aligned the song across receivers. Correct temporal alignment is necessary for correct acoustic localization. Full details of the validation procedure are included in the manuscript in review. 
+    
+Keywords:
+    localization, passive acoustic monitoring, songbird, Pennsylvania, bioacoustics, American Redstart, Hooded Warbler, Common Yellowthroat, Red-eyed Vireo, Chestnut-sided Warbler, Tennessee Warbler
+
+Intellectual Rights:
+    Creative Commons license - Attribution - CC BY 4.0
