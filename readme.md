@@ -231,7 +231,7 @@ We thank Chapin Czarnecki, Hannah Nossan, and Maya Lapp for assistance with fiel
 
 
 ## License
-MIT License. See LICENSE.txt for details.
+Creative Commons license - Attribution - CC BY 4.0. See LICENSE.txt for details.
 
 ## References:
 [1] Huus, Jan, et al. "HawkEars: A regional, high-performance avian acoustic classifier." Ecological Informatics 87 (2025): 103122.
