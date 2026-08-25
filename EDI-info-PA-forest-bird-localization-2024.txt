@@ -17,26 +17,28 @@ Contacts:
         Lapp, Sam (sam.lapp@colorado.edu). University of Pittsburgh. https://orcid.org/0000-0003-1637-6822
 
 Geographic Coverage (in degrees EPSG:4326 WGS84 or what you get if you click on google maps):
-    Geographic Description: 200x200m recorder array in State Game Lands 111, Pennsylvania, USA.
-    West Bounding Coordinate: 
-    East Bounding Coordinate: 
-    North Bounding Coordinate: 
-    South Bounding Coordinate: 
+    Geographic Description: ~200x200 m recorder array in State Game Lands 111, Pennsylvania, USA.
+    West Bounding Coordinate: -79.36353766
+    East Bounding Coordinate: -79.36547909
+    North Bounding Coordinate: 39.90663222
+    South Bounding Coordinate: 39.90440719
 
-Metadata Coordinate Reference System (CRS):
-    EPSG:32617
-    
+Metadata Coordinate Reference System (CRS): grid-relative coordinates in meters, relative to the Western-most and Southern-most limits of the array:
+EPSG:32617: 639715.4580515426 E, 4418672.600945205 N (UTM 17S)
+
 Temporal Coverage:
-    Begin Date: 16 May 2024 06:00:00
-    End Date: 16 May 2024 12:00:00
+    Begin Date: 16 May 2024
+    End Date: 16 May 2024
 
 Taxonomic Coverage:
-    Setophaga ruticilla
-    Setophaga citrina
-    Geothlypis trichas
-    Vireo olivaceus
     Setophaga pensylvanica
+    Geothlypis trichas
+    Setophaga citrina
+    Pipilo erythrophthalmus
     Leiothlypis peregrina
+    Vireo olivaceus
+    Seiurus aurocapilla
+    Setophaga ruticilla
 
 Abstract:
     The Abstract will be used by full-text searches, and it should be rich with descriptive text. Multiple paragraphs may be included. It should contain enough information to allow potential data users to understand the data and decide on its fitness for use.
