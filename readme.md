@@ -20,6 +20,8 @@ size: 3.1 Gb
 Metadata Coordinate Reference System (CRS): grid-relative coordinates in meters, relative to the Western-most and Southern-most limits of the array:
 EPSG:32617: 639715.4580515426 E, 4418672.600945205 N (UTM Zone 17S)
 
+Audio clips were extracted with an offset for the calculated time of arrival per receiver. As a result, for well-localized events, the localized song will be temporally aligned in the clips, while the absolute real-world start time of each clip differs. 
+
 
 ## Study description
 
@@ -76,6 +78,8 @@ Columns:
 class: English common name, Avilist 2025 taxonomy; these values are used in `label` column of localized_events.csv
 event_count: number of localized events in the dataset
 scientific_name: Avilist 2025 scientific name
+low_f: lower frequency of bandpass filter used prior to cross correlation during acoustic localization, in Hz
+high_f: upper frequency of bandpass filter used prior to cross correlation during acoustic localization, in Hz
 
 
 `/localization_metadata/audio_file_table.csv`: lists all audio files with a mapping to the microphone metadata (`point_table.csv`) using the `point_id` column. 
@@ -108,7 +112,7 @@ temp: temperature in celcius at time of recording
 `/audio/`: Contains 10-second audio clips from each microphone for each localized event, temporally centered on the 3-second window where the event occurred
 
 ### Scripts
-Scripts in this repository are included for reference, rather than to reproduce the exact localization parameters in the included tables. Running the scripts requires access to the large, unpublished passive acoustic monitoring dataset. 
+Scripts in this repository are included for reference, rather than to reproduce the exact localization parameters in the included tables. Running the scripts requires access to the large, unpublished passive acoustic monitoring dataset. The exception is that the review.ipynb notebook can be run on the included data from this repository to visualize temporal alignment of localized songs. 
 
 
 `/scripts/1_sync_audio/sync_utils.py`: python script with functions to synchronize audio files 
@@ -195,7 +199,7 @@ Detector name and version: HawkEars v1.0.8 [1]
 Link to detector information: https://github.com/jhuus/HawkEars
 
 Post-processing detector outputs: 
-We used a universal score threshold of -1 (logit score) for species detections, and excluded several non-local species from the HawkEars detections. We then examined species detection rates to select the species included in this dataset. 
+We used a universal score threshold of -1 (logit score) for species detections, and excluded several non-local species from the HawkEars detections. We then examined species detection rates to select the species included in this dataset. We did not manually verify species detections before localization, as we later perform manual review of localized events. 
 
 Scripts/resources: 
 `scripts/2_bird_classification/2_select_detections_to_localize.ipynb`
@@ -203,8 +207,13 @@ Scripts/resources:
 ## Localization:
 Time-delay-of-arrival based acoustic localization was performed in OpenSoundscape v0.12.1. 
 
-Localization algorithm: SoundFinder
-Time delay calculation algorithm: GCC-PHAT
+Localization algorithm: 
+- tdoa optimization with SoundFinder
+
+Time delay calculation:
+- Cross correlation algorithm: GCC-PHAT
+- Filter: bandpass filter is applied prior to cross correlation, using species specific frequency ranges listed in `classes.csv`
+
 
 Error rejection parameters: 
 - Minimum number of microphones with detection to attempt localization: 5

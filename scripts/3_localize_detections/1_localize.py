@@ -45,9 +45,7 @@ sp_counts = detections.astype(int).sum()
 # skip species if < min_n_receivers detections
 sp_list = sp_counts[sp_counts > min_n_receivers].index.values
 
-species_freq_ranges = pd.read_csv("../resources/species_freq_ranges.csv").set_index(
-    "english_common"
-)
+species_freq_ranges = pd.read_csv("../../classes.csv").set_index("class")
 bandpass_ranges = {
     sp: [species_freq_ranges.at[sp, "low_f"], species_freq_ranges.at[sp, "high_f"]]
     for sp in detections.columns

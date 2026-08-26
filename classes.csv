@@ -1,9 +1,9 @@
-class,event_count,scientific_name
-Chestnut-sided Warbler,151,Setophaga pensylvanica
-Common Yellowthroat,151,Geothlypis trichas
-Hooded Warbler,151,Setophaga citrina
-Eastern Towhee,150,Pipilo erythrophthalmus
-Tennessee Warbler,150,Leiothlypis peregrina
-Red-eyed Vireo,150,Vireo olivaceus
-Ovenbird,149,Seiurus aurocapilla
-American Redstart,134,Setophaga ruticilla
+class,event_count,scientific_name,low_f,high_f
+Chestnut-sided Warbler,151,Setophaga pensylvanica,3530,6550
+Common Yellowthroat,151,Geothlypis trichas,3450,5430
+Hooded Warbler,151,Setophaga citrina,3360,5770
+Eastern Towhee,150,Pipilo erythrophthalmus,3010,5040
+Tennessee Warbler,150,Leiothlypis peregrina,5170,9300
+Red-eyed Vireo,150,Vireo olivaceus,2410,4820
+Ovenbird,149,Seiurus aurocapilla,3010,6120
+American Redstart,134,Setophaga ruticilla,5080,7970

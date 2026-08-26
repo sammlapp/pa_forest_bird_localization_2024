@@ -1,2 +1,4 @@
 audio/
 .DS_Store
+reformat_tables.ipynb
+*.pyc
